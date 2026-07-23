@@ -1,0 +1,6 @@
+interface:
+  display_name: "Zama Illustrations"
+  short_description: "Generates whimsical, hand-drawn Zama-style illustrations featuring the Zami character for FHE and confidential-finance content"
+  default_prompt: "Use $zama-illustrations to design and generate a few whimsical Zami illustrations for this article."
+policy:
+  allow_implicit_invocation: true
