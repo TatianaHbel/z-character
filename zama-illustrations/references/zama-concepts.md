@@ -23,6 +23,7 @@ This is the reference the original skill doesn't have: a shared dictionary so th
 | TVS (Total Value Shielded) | A warehouse of stacked sealed yellow boxes; Zami updates a tally board with just one number |
 | Quantum resistance | A tiny menacing "quantum" critter bouncing off a wall built as a lattice grid; Zami leans on the wall, unbothered |
 | "HTTPS for public blockchains" | Two Zamis exchanging sealed boxes through a transparent public pipe; everyone can see boxes move, nobody can see inside |
+| Public ERC-20 vs confidential ERC-7984 vesting | Mirrored vesting machines on matching blockchain rails: public side exposes a readable amount note to observer eyes; confidential side stores a sealed yellow box plus public handle, with confused observer eyes and a beneficiary-only local-decrypt thought bubble |
 | Same chain, no bridging | Everything happens on one continuous ground line — never draw a bridge between islands for shield/unshield |
 | Onchain / offchain split | A horizon line: chain stuff on the ground, coprocessor machinery as a shed just below, connected by a chute |
 

@@ -21,6 +21,7 @@ Consult as needed:
 - `references/zama-concepts.md` — canonical visual metaphors for FHE / Zama Protocol concepts
 - `references/composition-patterns.md` — structural approaches and originality rules
 - `references/prompt-template.md` — single-image generation framework
+- `references/approved-examples.md` — approved outputs with prompts; consult when the request resembles an existing example
 - `references/qa-checklist.md` — validation criteria and revision guidelines
 
 ## Workflow Overview
@@ -33,6 +34,8 @@ Offer a shot list noting which paragraph each image supports, its subject, core 
 
 **3. Generate Single Images**
 When explicitly requested, generate images individually without waiting for approval. Each image conveys one core structure through hand-drawn black line art, pure white background, minimal handwritten annotations (black primary, yellow highlights, red only for warnings), and generous whitespace. Use the template in `references/prompt-template.md`.
+
+When a request resembles an approved example, read `references/approved-examples.md` and reuse its semantic choices, constraints, and composition lessons. Do not copy the example exactly unless the user asks for that specific composition.
 
 Always pass `assets/mascot/zami-v1-reference.png` as an image reference to the image model on every generation — character consistency depends on it, not just on the text description. The user should never need to describe the character, the style, or the palette: all of that comes from this skill's references. The user only provides the content to illustrate.
 
