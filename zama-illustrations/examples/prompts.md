@@ -24,6 +24,12 @@ Use the zama-illustrations skill. Illustrate: with FHE you can compute on encryp
 data without ever decrypting it.
 ```
 
+Saved example: `images/03-fhe-encrypted-compute.png` — a confidential transfer computed
+end-to-end on sealed boxes (Alice balance / amount / Bob balance in, new balances out),
+with the consensus press working on a closed box and outline-Zamis auditing from outside.
+A reference-quality output: supporting cast, sealed-box law, yellow semantics, and label
+economy all hold.
+
 ## Iterations log (`iterations/`)
 
 - `v1-transaction-privacy-first-test.png` — first-ever output of the skill (July 2026).
