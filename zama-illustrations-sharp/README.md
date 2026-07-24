@@ -61,6 +61,6 @@ registered by asking `what skills do you have available?`.
 
 ## Status
 
-v1 scaffold — pending: generate and save the canonical sharp mascot reference
-(`assets/mascot/zami-sharp-v1-reference.png`), test generations, and examples.
+v1 — canonical mascot reference included (`assets/mascot/zami-sharp-v1-reference.png`,
+drawn to spec; editable SVG source next to it). Pending: test generations and examples.
 Internal use only.

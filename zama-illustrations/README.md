@@ -58,6 +58,7 @@ runtime). The skill itself is model-agnostic: it produces the prompts and runs t
 
 ## Status
 
-v1 scaffold — pending: mascot design validation (generate candidates, pick final look + name),
-example illustrations from a real Zama article, and a `scripts/generate` helper for the chosen
-image backend. Internal use only.
+v1 — canonical mascot locked for testing (final IP name/design pending team review).
+`examples/prompts.md` lists the showcase shots; generate them and drop the results in
+`examples/images/`. First-test iteration record lives in `examples/iterations/`.
+Internal use only.
