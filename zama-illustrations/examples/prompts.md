@@ -30,6 +30,12 @@ with the consensus press working on a closed box and outline-Zamis auditing from
 A reference-quality output: supporting cast, sealed-box law, yellow semantics, and label
 economy all hold.
 
+Actual prompt used: the skill was given the full "The Protocol" article excerpt (saved in
+`inputs/the-protocol-excerpt.md`) with the invocation `Use the zama-illustrations skill.
+I need one illustration explaining: <article>`. The skill distilled ~600 words into the
+article's own anchor scene — the Alice→Bob confidential transfer — on its own. That's the
+digest step working: give it real content, not scene descriptions.
+
 ## Iterations log (`iterations/`)
 
 - `v1-transaction-privacy-first-test.png` — first-ever output of the skill (July 2026).
