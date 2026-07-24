@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- Zami Sharp v1 — canonical reference, drawn to spec (mascot-ip.md) -->
+  <rect width="1024" height="1024" fill="#FFFFFF"/>
+
+  <!-- arms: thin straight black lines from near the top corners, hanging down the sides -->
+  <line x1="270" y1="252" x2="238" y2="600" stroke="#000000" stroke-width="11" stroke-linecap="square"/>
+  <line x1="754" y1="252" x2="786" y2="600" stroke="#000000" stroke-width="11" stroke-linecap="square"/>
+
+  <!-- body: solid square, sharp 90-degree corners, flat Zama yellow, constant black stroke -->
+  <rect x="272" y="200" width="480" height="480" fill="#FFD209" stroke="#000000" stroke-width="16" stroke-linejoin="miter"/>
+
+  <!-- eyes: two equal black dots, wide apart, upper third -->
+  <circle cx="412" cy="348" r="21" fill="#000000"/>
+  <circle cx="612" cy="348" r="21" fill="#000000"/>
+
+  <!-- legs: thin straight lines with small right-angle feet -->
+  <polyline points="430,688 430,850 394,850" fill="none" stroke="#000000" stroke-width="11" stroke-linecap="square" stroke-linejoin="miter"/>
+  <polyline points="594,688 594,850 630,850" fill="none" stroke="#000000" stroke-width="11" stroke-linecap="square" stroke-linejoin="miter"/>
+</svg>
